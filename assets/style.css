@@ -142,4 +142,6 @@ footer{background:#F3EAE8;margin-top:0}
 
 .cat{font-family:Montserrat,sans-serif;font-weight:700;font-size:22px;margin:36px 0 14px}.cat:first-child{margin-top:0}
 .dcard.hide{display:none}
+.err{display:none;color:#B3261E;font-size:12px;font-weight:500}.invalid .err{display:block}.invalid input,.invalid select{border-color:#B3261E}
+.ba{position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:var(--blush);user-select:none}.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.ba-after{position:absolute;inset:0;clip-path:inset(0 0 0 var(--p))}.ba-after::before{content:;position:absolute;top:0;bottom:0;left:var(--p);width:2px;background:#fff;z-index:2}.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}.ba-l,.ba-r{position:absolute;bottom:14px;font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;background:rgba(255,255,255,.9);padding:5px 10px;border-radius:999px;pointer-events:none}.ba-l{left:14px}.ba-r{right:14px}
 .tabs button{min-height:44px;display:flex;align-items:center;padding:0 20px;border-radius:999px;background:transparent;font:500 14px Inter,sans-serif;color:var(--ink);cursor:pointer}.tabs button.on{background:var(--ink);color:#fff}

@@ -1,4 +1,8 @@
 {
   "trailingSlash": true,
-  "cleanUrls": false
+  "cleanUrls": false,
+  "redirects": [
+    { "source": "/haqqimizda", "destination": "/neticeler/", "permanent": true },
+    { "source": "/haqqimizda/", "destination": "/neticeler/", "permanent": true }
+  ]
 }
