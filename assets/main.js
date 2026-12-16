@@ -4,11 +4,68 @@
   var burger = document.querySelector('.burger');
   if (burger) burger.addEventListener('click', function () { header.classList.toggle('open'); });
 
-  // Əvvəl / sonra müqayisə sürüşdürücüsü
-  document.querySelectorAll('.ba input[type=range]').forEach(function (r) {
-    var box = r.closest('.ba');
-    r.addEventListener('input', function () { box.style.setProperty('--p', r.value + '%'); });
-  });
+  // Banner slayd-şou: 4 saniyədən bir, oxlar, nöqtələr, sürüşdürmə
+  var hs = document.querySelector('.hs');
+  if (hs) {
+    var slides = hs.querySelectorAll('.hs-slide'), dots = hs.querySelectorAll('.hs-dots button'), cur = 0, timer;
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function show(n) {
+      cur = (n + slides.length) % slides.length;
+      slides.forEach(function (s, i) { s.classList.toggle('on', i === cur); });
+      dots.forEach(function (d, i) { d.classList.toggle('on', i === cur); d.setAttribute('aria-current', i === cur ? 'true' : 'false'); });
+    }
+    function start() { stop(); if (!reduce) timer = setInterval(function () { show(cur + 1); }, 4000); }
+    function stop() { clearInterval(timer); }
+    hs.querySelector('.hs-prev').addEventListener('click', function () { show(cur - 1); start(); });
+    hs.querySelector('.hs-next').addEventListener('click', function () { show(cur + 1); start(); });
+    dots.forEach(function (d, i) { d.addEventListener('click', function () { show(i); start(); }); });
+    hs.addEventListener('mouseenter', stop); hs.addEventListener('mouseleave', start);
+    var x0 = null;
+    hs.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; stop(); }, { passive: true });
+    hs.addEventListener('touchend', function (e) {
+      if (x0 !== null) { var dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) show(cur + (dx < 0 ? 1 : -1)); }
+      x0 = null; start();
+    });
+    start();
+  }
+
+  // Əvvəl / sonra: modal müqayisə
+  var modal = document.getElementById('baModal');
+  if (modal) {
+    var cards = Array.prototype.slice.call(document.querySelectorAll('.ba-card'));
+    var cmp = document.getElementById('cmp'), knob = cmp.querySelector('.cmp-knob');
+    var imgB = document.getElementById('cmpBefore'), imgA = document.getElementById('cmpAfter');
+    var lblL = cmp.querySelector('.cmp-l'), lblR = cmp.querySelector('.cmp-r'), count = document.getElementById('baCount');
+    var idx = 0, drag = false;
+    function setP(p) {
+      p = Math.max(0, Math.min(100, p));
+      cmp.style.setProperty('--p', p + '%');
+      knob.setAttribute('aria-valuenow', Math.round(p));
+      lblL.style.opacity = p < 12 ? 0 : 1; lblR.style.opacity = p > 88 ? 0 : 1;
+    }
+    function load(i) {
+      idx = (i + cards.length) % cards.length;
+      var c = cards[idx];
+      imgB.src = c.dataset.b; imgA.src = c.dataset.a;
+      count.textContent = (idx + 1) + ' / ' + cards.length;
+      setP(50);
+    }
+    function fromEvent(e) { var r = cmp.getBoundingClientRect(); setP((e.clientX - r.left) / r.width * 100); }
+    cards.forEach(function (c, i) { c.addEventListener('click', function () { load(i); modal.showModal(); knob.focus(); }); });
+    cmp.addEventListener('pointerdown', function (e) { drag = true; cmp.setPointerCapture(e.pointerId); fromEvent(e); });
+    cmp.addEventListener('pointermove', function (e) { if (drag) fromEvent(e); });
+    cmp.addEventListener('pointerup', function () { drag = false; });
+    cmp.addEventListener('pointercancel', function () { drag = false; });
+    knob.addEventListener('keydown', function (e) {
+      var p = parseFloat(knob.getAttribute('aria-valuenow'));
+      if (e.key === 'ArrowLeft') { setP(p - 5); e.preventDefault(); }
+      if (e.key === 'ArrowRight') { setP(p + 5); e.preventDefault(); }
+    });
+    document.getElementById('baPrev').addEventListener('click', function () { load(idx - 1); });
+    document.getElementById('baNext').addEventListener('click', function () { load(idx + 1); });
+    document.getElementById('baClose').addEventListener('click', function () { modal.close(); });
+    modal.addEventListener('click', function (e) { if (e.target === modal) modal.close(); });
+  }
 
   // Əlaqə forması → WhatsApp
   var form = document.getElementById('waForm');
