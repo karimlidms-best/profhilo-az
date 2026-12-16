@@ -7,7 +7,7 @@
   // Banner slayd-şou: 4 saniyədən bir, oxlar, nöqtələr, sürüşdürmə
   var hs = document.querySelector('.hs');
   if (hs) {
-    var slides = hs.querySelectorAll('.hs-slide'), dots = hs.querySelectorAll('.hs-dots button'), cur = 0, timer;
+    var slides = hs.querySelectorAll('.hs-slide'), dots = hs.parentNode.querySelectorAll('.hs-dots button'), cur = 0, timer;
     var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     function show(n) {
       cur = (n + slides.length) % slides.length;
