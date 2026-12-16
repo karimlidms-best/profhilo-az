@@ -70,6 +70,7 @@
   // Əlaqə forması → WhatsApp
   var form = document.getElementById('waForm');
   if (form) {
+    if (/[?&]rol=hekim/.test(location.search)) form.elements.role.value = 'Həkiməm';
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var f = form.elements, ok = true;

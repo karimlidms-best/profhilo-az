@@ -140,6 +140,7 @@ footer{background:#F3EAE8;margin-top:0}
   .band .f{border-left:none}.dark{padding:32px}
 }
 
+.fh{font-family:Montserrat,sans-serif!important;font-weight:800!important;font-size:14px!important;letter-spacing:2px!important;color:var(--ink);position:relative;padding-bottom:12px;margin-bottom:18px!important}.fh::after{content:"";position:absolute;left:0;bottom:0;width:28px;height:3px;border-radius:3px;background:var(--ink)}
 .cat{font-family:Montserrat,sans-serif;font-weight:700;font-size:22px;margin:36px 0 14px}.cat:first-child{margin-top:0}
 .dcard.hide{display:none}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
