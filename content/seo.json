@@ -1,0 +1,76 @@
+{
+  "pages": [
+    {
+      "path": "/",
+      "page": "Ana səhifə",
+      "title": "Profhilo Bakı — Biostimulyator | Rəsmi sayt",
+      "description": "Profhilo® — dərini nəmləndirən və elastikliyini artıran biostimulyator. 5 nöqtə proseduru, məhsullar və Bakıda təsdiqlənmiş həkimlər."
+    },
+    {
+      "path": "/mehsullar/",
+      "page": "Məhsullar",
+      "title": "Profhilo Məhsulları: Biostimulyator, Structura, Body",
+      "description": "Profhilo® biostimulyator ailəsi: dəri keyfiyyəti üçün Profhilo, üz strukturu üçün Structura, bədən dərisi üçün Body. Müqayisə və tətbiq sahələri."
+    },
+    {
+      "path": "/mehsullar/profhilo/",
+      "page": "Profhilo®",
+      "title": "Profhilo — 5 Nöqtə Proseduru ilə Biostimulyator",
+      "description": "Profhilo® 5 nöqtə proseduru ilə üz və boyunda dərini nəmləndirir, kollagen və elastin sintezini stimullaşdırır. Tərkib, texnika və həkimlər."
+    },
+    {
+      "path": "/mehsullar/structura/",
+      "page": "Profhilo® Structura",
+      "title": "Profhilo Structura — Üz üçün Estetik Prosedur",
+      "description": "Profhilo® Structura piy toxumasını bərpa edən, sallanma və həcm itkisinə qarşı lipolifting effektli estetik prosedurdur. 90 mq HA, 2 seans."
+    },
+    {
+      "path": "/mehsullar/body/",
+      "page": "Profhilo® Body",
+      "title": "Profhilo Body — Bədən Dərisi üçün Estetik Prosedur",
+      "description": "Profhilo® Body qarın və qolun iç tərəfində dəri boşalmasına qarşı estetik prosedurdur: 48+48 mq HA, 10 nöqtə, 2 seans. Bakıda həkimlər."
+    },
+    {
+      "path": "/hekimler/",
+      "page": "Həkimlər",
+      "title": "Profhilo Bakı — Təsdiqlənmiş Həkimlər və Klinikalar",
+      "description": "Bakıda və regionlarda Profhilo® ilə işləyən 104 təsdiqlənmiş həkim. Ad, klinika və ya şəhərə görə axtarın, konsultasiyaya onlayn yazılın."
+    },
+    {
+      "path": "/texnologiya/",
+      "page": "Texnologiya",
+      "title": "5 Nöqtə Proseduru (BAP) və NAHYCO® | Profhilo",
+      "description": "Profhilo® 5 nöqtə proseduru (BAP texnikası) necə aparılır və NAHYCO® texnologiyası necə işləyir: H-HA və L-HA hibrid kompleksləri."
+    },
+    {
+      "path": "/neticeler/",
+      "page": "Nəticələr",
+      "title": "Profhilo Nəticələri — Əvvəl və Sonra | Təbii Görünüş",
+      "description": "Profhilo® nəticələri: daha nəmli, elastik və parlaq dəri, üz cizgiləri dəyişmədən. 5 nöqtə proseduru ilə təbii yenilənmə. Həkim tapın."
+    },
+    {
+      "path": "/faq/",
+      "page": "FAQ",
+      "title": "Profhilo Qiyməti, Seanslar və Nəticə — Suallar (FAQ)",
+      "description": "Profhilo qiyməti nədən asılıdır, neçə seans lazımdır, nəticə nə vaxt görünür? Profhilo® proseduru haqqında ən çox verilən sualların cavabları."
+    },
+    {
+      "path": "/elaqe/",
+      "page": "Əlaqə",
+      "title": "Əlaqə — Profhilo Azərbaycan | Arash Company",
+      "description": "Profhilo® haqqında sualınız var? Pasiyentlər, həkimlər və klinikalar üçün Arash Company ilə əlaqə: telefon, e-poçt, WhatsApp."
+    },
+    {
+      "path": "/mexfilik-siyaseti/",
+      "page": "Məxfilik siyasəti",
+      "title": "Məxfilik siyasəti | Profhilo Azərbaycan",
+      "description": "Profhilo.az saytında şəxsi məlumatların istifadəsi, WhatsApp vasitəsilə müraciətlər və üçüncü tərəf xidmətləri haqqında məlumat."
+    },
+    {
+      "path": "/istifade-sertleri/",
+      "page": "İstifadə şərtləri",
+      "title": "İstifadə şərtləri | Profhilo Azərbaycan",
+      "description": "Profhilo.az saytının istifadə şərtləri: məlumatın xarakteri, tibbi məsləhət olmaması, əqli mülkiyyət və məsuliyyət."
+    }
+  ]
+}

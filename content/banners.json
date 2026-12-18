@@ -1,0 +1,23 @@
+{
+  "hero": {
+    "image": "/assets/img/hero.jpg",
+    "alt": "Sağlam, parlaq dərili qadın portreti"
+  },
+  "slides": [
+    {
+      "desktop": "/assets/img/banner-d1.jpg",
+      "mobile": "/assets/img/banner-1.jpg",
+      "alt": "Profhilo® — Əsl gözəllik hər yaşda özün kimi olmaqdır!"
+    },
+    {
+      "desktop": "/assets/img/banner-d2.jpg",
+      "mobile": "/assets/img/banner-2.jpg",
+      "alt": "Profhilo® — Əsl gözəllik dərinin keyfiyyətindən başlayır! Kosmetoloqunuzdan soruşun"
+    },
+    {
+      "desktop": "/assets/img/banner-d3.jpg",
+      "mobile": "/assets/img/banner-3.jpg",
+      "alt": "Profhilo® — Əsl gözəllik dərinin keyfiyyətindən başlayır! Kosmetoloqunuzdan soruşun"
+    }
+  ]
+}

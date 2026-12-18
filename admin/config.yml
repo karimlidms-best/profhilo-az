@@ -1,0 +1,86 @@
+# Profhilo.az admin panel (Decap CMS)
+# Backend ayarları admin/index.html-də CMS.init ilə verilir.
+backend:
+  name: github
+  repo: karimlidms-best/profhilo-az
+  branch: main
+  commit_messages:
+    update: "Admin: {{collection}} / {{slug}} yeniləndi"
+    uploadMedia: "Admin: {{path}} yükləndi"
+
+locale: tr
+media_folder: assets/uploads
+public_folder: /assets/uploads
+
+collections:
+  - name: banners
+    label: Bannerlər
+    editor: { preview: false }
+    files:
+      - name: banners
+        label: Bannerlər
+        file: content/banners.json
+        fields:
+          - label: Ana səhifənin əsas şəkli
+            name: hero
+            widget: object
+            collapsed: false
+            fields:
+              - { label: Şəkil, name: image, widget: image, choose_url: false, hint: "Şaquli portret, ən azı 1000 × 1250 px. JPG, 400 KB-dan az." }
+              - { label: Şəklin təsviri (alt), name: alt, widget: string, hint: "Google və ekran oxuyucular üçün qısa təsvir." }
+          - label: Nəticələr səhifəsinin banner slayderi
+            name: slides
+            label_singular: Banner
+            widget: list
+            summary: "{{fields.alt}}"
+            min: 1
+            fields:
+              - { label: Kompüter üçün şəkil, name: desktop, widget: image, choose_url: false, hint: "2560 × 800 px. Mətn və loqo kənarlardan 180 px, altdan 100 px içəridə olsun." }
+              - { label: Telefon üçün şəkil, name: mobile, widget: image, choose_url: false, hint: "1280 × 720 px (16:9)." }
+              - { label: Bannerin mətni (alt), name: alt, widget: string, hint: "Bannerdə yazılan mətn. Google və ekran oxuyucular üçün." }
+
+  - name: products
+    label: Məhsullar
+    editor: { preview: false }
+    files:
+      - name: profhilo
+        label: Profhilo®
+        file: content/products/profhilo.json
+        fields: &productFields
+          - { label: Məhsul, name: name, widget: hidden }
+          - { label: Məhsulun şəkli, name: image, widget: image, choose_url: false, hint: "Ağ və ya şəffaf fonlu qablaşdırma şəkli. Ana səhifədə, Məhsullar səhifəsində və məhsulun öz səhifəsində görünür." }
+          - { label: Şəklin təsviri (alt), name: alt, widget: string }
+          - { label: Qısa təsvir (kartlarda), name: short, widget: text, hint: "Ana səhifədəki və Məhsullar səhifəsindəki kartda görünür. 1–2 cümlə." }
+          - { label: Alt başlıq (məhsul səhifəsi), name: subtitle, widget: string, hint: "Məhsul adının altındakı iri cümlə." }
+          - { label: Əsas təsvir (məhsul səhifəsi), name: description, widget: text }
+          - { label: Nəticəsi (məhsul səhifəsi), name: result, widget: text, hint: "Səhifənin aşağısındakı tünd göy blokda görünür." }
+      - name: structura
+        label: Profhilo® Structura
+        file: content/products/structura.json
+        fields: *productFields
+      - name: body
+        label: Profhilo® Body
+        file: content/products/body.json
+        fields: *productFields
+
+  - name: seo
+    label: Meta (SEO)
+    editor: { preview: false }
+    files:
+      - name: seo
+        label: Səhifələrin meta title və description-ları
+        file: content/seo.json
+        fields:
+          - label: Səhifələr
+            name: pages
+            label_singular: Səhifə
+            widget: list
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            summary: "{{fields.page}}  —  {{fields.path}}"
+            fields:
+              - { label: Səhifə, name: page, widget: hidden }
+              - { label: Ünvan, name: path, widget: hidden }
+              - { label: Meta title, name: title, widget: string, hint: "Tövsiyə: 50–60 simvol. Açar söz əvvəldə olsun." }
+              - { label: Meta description, name: description, widget: text, hint: "Tövsiyə: 140–160 simvol." }

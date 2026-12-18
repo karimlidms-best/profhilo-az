@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Profhilo.az — Admin panel</title>
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="cms-config-url" type="text/yaml" href="/admin/config.yml">
+</head>
+<body>
+  <script>window.CMS_MANUAL_INIT = true;</script>
+  <script src="/admin/vendor/decap-cms.js"></script>
+  <script>
+    // Giriş həmişə saytın öz domenindən keçir (vercel.app və ya profhilo.az)
+    CMS.init({
+      config: {
+        backend: {
+          name: 'github',
+          repo: 'karimlidms-best/profhilo-az',
+          branch: 'main',
+          base_url: window.location.origin,
+          auth_endpoint: 'api/auth/'
+        },
+        site_url: window.location.origin,
+        display_url: window.location.origin
+      }
+    });
+  </script>
+</body>
+</html>
