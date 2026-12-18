@@ -183,3 +183,14 @@ footer{background:#F3EAE8;margin-top:0}
 .err{display:none;color:#B3261E;font-size:12px;font-weight:500}.invalid .err{display:block}.invalid input,.invalid select{border-color:#B3261E}
 .ba{position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:var(--blush);user-select:none}.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.ba-after{position:absolute;inset:0;clip-path:inset(0 0 0 var(--p))}.ba-after::before{content:;position:absolute;top:0;bottom:0;left:var(--p);width:2px;background:#fff;z-index:2}.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}.ba-l,.ba-r{position:absolute;bottom:14px;font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;background:rgba(255,255,255,.9);padding:5px 10px;border-radius:999px;pointer-events:none}.ba-l{left:14px}.ba-r{right:14px}
 .tabs button{min-height:44px;display:flex;align-items:center;padding:0 20px;border-radius:999px;background:transparent;font:500 14px Inter,sans-serif;color:var(--ink);cursor:pointer}.tabs button.on{background:var(--ink);color:#fff}
+/* Header: sosial şəbəkələr + *9009 */
+.hx{display:flex;align-items:center;gap:18px;padding-right:4px}
+.hx-soc{display:flex;align-items:center;gap:6px;padding-right:18px;border-right:1px solid var(--line2)}
+.soc{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;color:var(--ink);cursor:pointer;transition:background .15s}
+.soc:hover{background:var(--blush)}
+.hx-tel{display:inline-flex;align-items:center;gap:7px;font:700 16px Montserrat,sans-serif;color:var(--ink);text-decoration:none;white-space:nowrap}
+.hx-tel:hover{opacity:.8}
+.menu .m-soc{display:none}
+@media (max-width:1400px){.hx-soc{display:none}}
+@media (max-width:1180px){.hx{margin-left:auto}header.open .menu .m-soc{display:flex;gap:6px;padding-top:10px}.burger{margin-left:0}}
+@media (max-width:720px){.nav{gap:8px}.hx{gap:8px;padding-right:0}.hx-tel{width:42px;height:42px;border:1px solid var(--line2);border-radius:50%;background:#fff;justify-content:center;font-size:0;gap:0}.burger{width:42px;height:42px}}
