@@ -46,6 +46,7 @@
     function load(i) {
       idx = (i + cards.length) % cards.length;
       var c = cards[idx];
+      cmp.classList.toggle('p', c.dataset.r === 'p');
       imgB.src = c.dataset.b; imgA.src = c.dataset.a;
       count.textContent = (idx + 1) + ' / ' + cards.length;
       setP(50);
