@@ -202,3 +202,5 @@ footer{background:#F3EAE8;margin-top:0}
 
 .tag.vtag{display:inline-flex;align-items:center;gap:4px;font-size:9px;letter-spacing:.6px;padding:2px 7px 2px 4px}
 .tag.vtag svg{flex:none;background:#fff;border-radius:50%}
+.ava.ph{overflow:hidden;background:var(--blush)}
+.ava.ph img{width:100%;height:100%;object-fit:cover;display:block}
