@@ -100,6 +100,10 @@
   var q = document.getElementById('q'), city = document.getElementById('city'), sort = document.getElementById('sort');
   var cnt = document.getElementById('cnt'), empty = document.getElementById('empty'), pager = document.getElementById('pager');
   var PER = 12, page = 1;
+  function fold(t) {
+    return t.toLocaleLowerCase('az').replace(/ə/g, 'e').replace(/ı/g, 'i').replace(/ö/g, 'o').replace(/ü/g, 'u')
+      .replace(/ğ/g, 'g').replace(/ş/g, 's').replace(/ç/g, 'c').replace(/\u0307/g, '');
+  }
 
   function btn(label, p, opts) {
     var b = document.createElement('button');
@@ -127,8 +131,16 @@
   function apply() {
     var order = sort.value === 'za' ? cards.slice().reverse() : cards;
     order.forEach(function (c) { list.appendChild(c); });
-    var s = (q.value || '').toLocaleLowerCase('az'), c = city.value;
-    var match = order.filter(function (card) { return (!c || card.dataset.city === c) && (!s || card.dataset.s.indexOf(s) > -1); });
+    var raw = (q.value || '').trim(), c = city.value;
+    var s = fold(raw).replace(/^@/, '').replace(/\s+/g, ' ');
+    var digits = raw.replace(/\D/g, '');
+    var isPhone = digits.length >= 3 && digits.length >= raw.replace(/[\s+()\-]/g, '').length - 1;
+    var match = order.filter(function (card) {
+      if (c && card.dataset.city !== c) return false;
+      if (!raw) return true;
+      if (isPhone) return (card.dataset.p || '').indexOf(digits) > -1;
+      return s.split(' ').every(function (w) { return card.dataset.s.indexOf(w) > -1; });
+    });
     var pages = Math.max(1, Math.ceil(match.length / PER));
     if (page > pages) page = pages;
     var from = (page - 1) * PER, to = from + PER;
