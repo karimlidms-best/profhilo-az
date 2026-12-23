@@ -1,0 +1,607 @@
+{
+  "featured": [
+    "leyla-abbasova",
+    "kamile-novruzova",
+    "zehra-eliyeva",
+    "eteri-kazimova",
+    "sehla-muradova",
+    "yegane-kerimova"
+  ],
+  "doctors": [
+    {
+      "name": "Aidə Həsrətli",
+      "slug": "aide-hesretli",
+      "city": "Bakı",
+      "phone": "+994 55 519 49 49",
+      "instagram": "by_aida.lbc"
+    },
+    {
+      "name": "Aydan Abdullayeva",
+      "slug": "aydan-abdullayeva",
+      "city": "Bakı",
+      "phone": "+994 55 352 16 62",
+      "instagram": "dr.aydan_"
+    },
+    {
+      "name": "Aygün Babaşova",
+      "slug": "aygun-babasova",
+      "city": "Şirvan",
+      "phone": "+994 50 389 95 99",
+      "instagram": ""
+    },
+    {
+      "name": "Aynur Süleymanova",
+      "slug": "aynur-suleymanova",
+      "city": "Bakı",
+      "phone": "+994 55 821 86 12",
+      "instagram": "dr.aynour"
+    },
+    {
+      "name": "Aysel Babacanova",
+      "slug": "aysel-babacanova",
+      "city": "Bakı",
+      "phone": "+994 55 808 07 06",
+      "instagram": "dr.ayselb"
+    },
+    {
+      "name": "Aysel İbadzadə",
+      "slug": "aysel-ibadzade",
+      "city": "Bakı",
+      "phone": "+994 50 707 75 77",
+      "instagram": "dr.ayseli"
+    },
+    {
+      "name": "Aytən Əzimova",
+      "slug": "ayten-ezimova",
+      "city": "Bakı",
+      "phone": "+994 50 228 73 73",
+      "instagram": "cosmetolog_ayten_azim"
+    },
+    {
+      "name": "Aytən Kərimova",
+      "slug": "ayten-kerimova",
+      "city": "Bakı",
+      "phone": "+994 50 702 78 76",
+      "instagram": "aytan_karimova"
+    },
+    {
+      "name": "Aytən Mirzəliyeva",
+      "slug": "ayten-mirzeliyeva",
+      "city": "Bakı",
+      "phone": "+994 10 716 78 76",
+      "instagram": "ayten_mirzaliyeva"
+    },
+    {
+      "name": "Çinarə Cəfərova",
+      "slug": "cinare-ceferova",
+      "city": "Bakı",
+      "phone": "+994 50 273 08 08",
+      "instagram": "dr.kosmetoloq.cinara"
+    },
+    {
+      "name": "Elnarə İsmayılova",
+      "slug": "elnare-ismayilova",
+      "city": "Bakı",
+      "phone": "+994 50 503 56 63",
+      "instagram": "dr.elnara_ismayilova"
+    },
+    {
+      "name": "Esmira Qədimova",
+      "slug": "esmira-qedimova",
+      "city": "Bakı",
+      "phone": "+994 55 778 66 36",
+      "instagram": "_dr_esmira_"
+    },
+    {
+      "name": "Eteri Kazımova",
+      "slug": "eteri-kazimova",
+      "city": "Bakı",
+      "phone": "+994 55 366 55 35",
+      "instagram": "dr.eteri_kazimova"
+    },
+    {
+      "name": "Fatimə Qasımova",
+      "slug": "fatime-qasimova",
+      "city": "Bakı",
+      "phone": "+994 51 608 66 16",
+      "instagram": "kosmetoloq.byfatima"
+    },
+    {
+      "name": "Fəridə Məmmədova",
+      "slug": "feride-memmedova",
+      "city": "Bakı",
+      "phone": "+994 51 941 74 33",
+      "instagram": "dr.farida_m"
+    },
+    {
+      "name": "Fidan Məmmədova",
+      "slug": "fidan-memmedova",
+      "city": "Bakı",
+      "phone": "+994 51 848 90 84",
+      "instagram": "kosmetoloq_.fidan"
+    },
+    {
+      "name": "Firuzə Əliyeva",
+      "slug": "firuze-eliyeva",
+      "city": "Bakı",
+      "phone": "+994 50 515 04 48",
+      "instagram": "dr.firuza_aliyeva"
+    },
+    {
+      "name": "Gülnar İsmayılova",
+      "slug": "gulnar-ismayilova",
+      "city": "Bakı",
+      "phone": "+994 55 678 80 02",
+      "instagram": "dr.kosmetoloq.gulnar"
+    },
+    {
+      "name": "Gülnarə Babayeva",
+      "slug": "gulnare-babayeva",
+      "city": "Bakı",
+      "phone": "+994 70 698 38 37",
+      "instagram": "dr.gulnare_babayeva"
+    },
+    {
+      "name": "Gülnarə Feyziyeva",
+      "slug": "gulnare-feyziyeva",
+      "city": "Bakı",
+      "phone": "+994 55 263 99 05",
+      "instagram": "dr.guliaa"
+    },
+    {
+      "name": "Günay Abasquliyeva",
+      "slug": "gunay-abasquliyeva",
+      "city": "Bakı",
+      "phone": "+994 50 888 77 75",
+      "instagram": "dr.gunay_abasquliyeva"
+    },
+    {
+      "name": "Günay Rəfiyeva",
+      "slug": "gunay-refiyeva",
+      "city": "Bakı",
+      "phone": "+994 50 629 92 95",
+      "instagram": "dr.rafiyeva"
+    },
+    {
+      "name": "Günel Sadıqova",
+      "slug": "gunel-sadiqova",
+      "city": "Bakı",
+      "phone": "+994 50 777 77 21",
+      "instagram": "kosmetoloq_sadiqova"
+    },
+    {
+      "name": "İndira Mütəllibzadə",
+      "slug": "indira-mutellibzade",
+      "city": "Bakı",
+      "phone": "+994 55 209 40 49",
+      "instagram": "indira_mutallibzade"
+    },
+    {
+      "name": "İradə Əliyeva",
+      "slug": "irade-eliyeva",
+      "city": "Bakı",
+      "phone": "+994 50 772 72 27",
+      "instagram": "dr.irada_aliyeva"
+    },
+    {
+      "name": "Jalə Şükürova",
+      "slug": "jale-sukurova",
+      "city": "Bakı",
+      "phone": "+994 77 305 31 73",
+      "instagram": "dr_jale_kosmetoloq"
+    },
+    {
+      "name": "Kafa xanım",
+      "slug": "kafa-xanim",
+      "city": "Bakı",
+      "phone": "+994 50 357 08 08",
+      "instagram": "ambassade_baku"
+    },
+    {
+      "name": "Kamilə Novruzova",
+      "slug": "kamile-novruzova",
+      "city": "Bakı",
+      "phone": "+994 55 780 05 30",
+      "instagram": "dr.camila_novruz"
+    },
+    {
+      "name": "Könül Cəfərova",
+      "slug": "konul-ceferova",
+      "city": "Bakı",
+      "phone": "+994 10 524 30 31",
+      "instagram": "kosmetoloq_konul_cafarova"
+    },
+    {
+      "name": "Könül Əliyeva",
+      "slug": "konul-eliyeva",
+      "city": "Bakı",
+      "phone": "+994 50 675 00 50",
+      "instagram": "drkonulaliyeva"
+    },
+    {
+      "name": "Lalə Məmmədova",
+      "slug": "lale-memmedova",
+      "city": "Bakı",
+      "phone": "+994 77 514 43 45",
+      "instagram": "md_lala.mammadova"
+    },
+    {
+      "name": "Ləman İsmayılova",
+      "slug": "leman-ismayilova",
+      "city": "Bakı",
+      "phone": "+994 55 609 32 00",
+      "instagram": "dr.kosmetoloq_dermatoloq_laman"
+    },
+    {
+      "name": "Leyla Abbasova",
+      "slug": "leyla-abbasova",
+      "city": "Bakı",
+      "phone": "+994 77 177 73 47",
+      "instagram": "dr.leyla_abbasova"
+    },
+    {
+      "name": "Leyla Novruzi",
+      "slug": "leyla-novruzi",
+      "city": "Bakı",
+      "phone": "+994 55 569 87 89",
+      "instagram": "dr.leyla_novruzi"
+    },
+    {
+      "name": "Mehriban Cəbrayılova",
+      "slug": "mehriban-cebrayilova",
+      "city": "Bakı",
+      "phone": "+994 50 760 34 00",
+      "instagram": ""
+    },
+    {
+      "name": "Nailə Behbudova",
+      "slug": "naile-behbudova",
+      "city": "Bakı",
+      "phone": "+994 50 444 22 46",
+      "instagram": "naila_behbudova"
+    },
+    {
+      "name": "Natalya Timoşkina",
+      "slug": "natalya-timoskina",
+      "city": "Bakı",
+      "phone": "+994 50 560 74 17",
+      "instagram": ""
+    },
+    {
+      "name": "Nərgiz Abbasova",
+      "slug": "nergiz-abbasova",
+      "city": "Bakı",
+      "phone": "+994 51 676 83 73",
+      "instagram": "kosmetoloq_nergiz"
+    },
+    {
+      "name": "Nərgiz Əliyeva",
+      "slug": "nergiz-eliyeva",
+      "city": "Bakı",
+      "phone": "+994 55 810 50 59",
+      "instagram": "by.nergizz"
+    },
+    {
+      "name": "Nərmin Namazova",
+      "slug": "nermin-namazova",
+      "city": "Bakı",
+      "phone": "+994 70 501 00 54",
+      "instagram": "dermatoloq_nermin.namazova"
+    },
+    {
+      "name": "Nəzakət Zərbəliyeva",
+      "slug": "nezaket-zerbeliyeva",
+      "city": "Bakı",
+      "phone": "+994 50 310 37 54",
+      "instagram": ""
+    },
+    {
+      "name": "Nigar Abdullayeva",
+      "slug": "nigar-abdullayeva",
+      "city": "Bakı",
+      "phone": "+994 50 609 96 56",
+      "instagram": "drnigar_kosmetoloq"
+    },
+    {
+      "name": "Nigar Bayramova",
+      "slug": "nigar-bayramova",
+      "city": "Gəncə",
+      "phone": "+994 10 214 33 55",
+      "instagram": "dr.nigar_bayramova"
+    },
+    {
+      "name": "Nigar Əsgərzadə",
+      "slug": "nigar-esgerzade",
+      "city": "Bakı",
+      "phone": "+994 50 784 08 80",
+      "instagram": "nigar_permanent_"
+    },
+    {
+      "name": "Nigar Mirhəsənova",
+      "slug": "nigar-mirhesenova",
+      "city": "Bakı",
+      "phone": "+994 50 665 02 04",
+      "instagram": "dr.nigar_mirhasanova"
+    },
+    {
+      "name": "Nigar Sadıqova",
+      "slug": "nigar-sadiqova",
+      "city": "Bakı",
+      "phone": "+994 55 229 40 14",
+      "instagram": "dr_nigar_sadiqova"
+    },
+    {
+      "name": "Nübar Hüseynova",
+      "slug": "nubar-huseynova",
+      "city": "Bakı",
+      "phone": "+994 77 533 95 82",
+      "instagram": "dr.nubar.huseynova"
+    },
+    {
+      "name": "Nuranə Mustafayeva",
+      "slug": "nurane-mustafayeva",
+      "city": "Bakı",
+      "phone": "+994 55 973 10 00",
+      "instagram": "dr_nuranamustafayeva"
+    },
+    {
+      "name": "Pərvanə Hacızadə",
+      "slug": "pervane-hacizade",
+      "city": "Bakı",
+      "phone": "+994 51 453 72 84",
+      "instagram": "dr.hacizadepervane"
+    },
+    {
+      "name": "Qönçə Kəlbəliyeva",
+      "slug": "qonce-kelbeliyeva",
+      "city": "Bakı",
+      "phone": "+994 55 211 01 79",
+      "instagram": ""
+    },
+    {
+      "name": "Rauf Namazəliyev",
+      "slug": "rauf-namazeliyev",
+      "city": "Bakı",
+      "phone": "+994 70 996 93 93",
+      "instagram": "rinoplastika.uzman.dr.rauf"
+    },
+    {
+      "name": "Rəfiqə Cavadova",
+      "slug": "refiqe-cavadova",
+      "city": "Bakı",
+      "phone": "+994 55 254 62 62",
+      "instagram": "dr_rafigajavadova"
+    },
+    {
+      "name": "Rəna Ocaqova",
+      "slug": "rena-ocaqova",
+      "city": "Bakı",
+      "phone": "+994 55 452 29 29",
+      "instagram": "dr.rena_ocaqova"
+    },
+    {
+      "name": "Rəna Şıxızadə",
+      "slug": "rena-sixizade",
+      "city": "Bakı",
+      "phone": "+994 55 203 31 34",
+      "instagram": "dermatoloq_dr.rena"
+    },
+    {
+      "name": "Rəşad İsayev",
+      "slug": "resad-isayev",
+      "city": "Bakı",
+      "phone": "+994 50 309 11 13",
+      "instagram": "dr.rashadisayev"
+    },
+    {
+      "name": "Ruhəngiz Məmmədova",
+      "slug": "ruhengiz-memmedova",
+      "city": "Bakı",
+      "phone": "+994 50 221 98 00",
+      "instagram": "doctor_ruhengiz"
+    },
+    {
+      "name": "Sahibə Əliyeva",
+      "slug": "sahibe-eliyeva",
+      "city": "Bakı",
+      "phone": "+994 70 397 04 27",
+      "instagram": "dr.sahibaliyeva"
+    },
+    {
+      "name": "Səbinə Ağayeva",
+      "slug": "sebine-agayeva",
+      "city": "Bakı",
+      "phone": "+994 51 444 00 17",
+      "instagram": "cosmetolog.sabii"
+    },
+    {
+      "name": "Səbinə İsgəndərova",
+      "slug": "sebine-isgenderova",
+      "city": "Bakı",
+      "phone": "+994 51 733 72 80",
+      "instagram": "_kosmetoloq_sabina"
+    },
+    {
+      "name": "Səbinə Şirinova",
+      "slug": "sebine-sirinova",
+      "city": "Bakı",
+      "phone": "+994 55 880 56 51",
+      "instagram": "dr_sabina73"
+    },
+    {
+      "name": "Şəhla Muradova",
+      "slug": "sehla-muradova",
+      "city": "Bakı",
+      "phone": "+994 50 285 77 57",
+      "instagram": "md_shahla.muradova"
+    },
+    {
+      "name": "Şərqiyyə Mehtiyeva",
+      "slug": "serqiyye-mehtiyeva",
+      "city": "Bakı",
+      "phone": "+994 50 417 00 01",
+      "instagram": ""
+    },
+    {
+      "name": "Sevda Hacıyeva",
+      "slug": "sevda-haciyeva",
+      "city": "Bakı",
+      "phone": "+994 50 323 59 90",
+      "instagram": "doctorsevdahaciyeva"
+    },
+    {
+      "name": "Sevil Nəcəfova",
+      "slug": "sevil-necefova",
+      "city": "Bakı",
+      "phone": "+994 51 527 76 01",
+      "instagram": "dr.najafova_cosmetologist"
+    },
+    {
+      "name": "Sevil Quvalova",
+      "slug": "sevil-quvalova",
+      "city": "Bakı",
+      "phone": "+994 51 330 07 87",
+      "instagram": "doctor.guvalova"
+    },
+    {
+      "name": "Sevinc Abdullayeva",
+      "slug": "sevinc-abdullayeva",
+      "city": "Bakı",
+      "phone": "+994 50 320 05 15",
+      "instagram": "dr.sevinj_abdullayeva"
+    },
+    {
+      "name": "Sevinc Müseyibova",
+      "slug": "sevinc-museyibova",
+      "city": "Bakı",
+      "phone": "+994 50 760 60 07",
+      "instagram": "dr.kosmetoloq.sevinc"
+    },
+    {
+      "name": "Sevinc Nuriyeva",
+      "slug": "sevinc-nuriyeva",
+      "city": "Bakı",
+      "phone": "+994 10 333 03 06",
+      "instagram": ""
+    },
+    {
+      "name": "Sevinc Rüstəmzadə",
+      "slug": "sevinc-rustemzade",
+      "city": "Bakı",
+      "phone": "+994 50 880 23 25",
+      "instagram": "sevinjrustamzade"
+    },
+    {
+      "name": "Sevinc Şamilova",
+      "slug": "sevinc-samilova",
+      "city": "Bakı",
+      "phone": "+994 50 308 08 30",
+      "instagram": "dr_sevaali"
+    },
+    {
+      "name": "Siddiqə Həsənova",
+      "slug": "siddiqe-hesenova",
+      "city": "Bakı",
+      "phone": "+994 55 641 39 09",
+      "instagram": "zeytun_estetika_by_dr_siddiqe"
+    },
+    {
+      "name": "Sumaya Süleymanova",
+      "slug": "sumaya-suleymanova",
+      "city": "Bakı",
+      "phone": "+994 50 257 57 07",
+      "instagram": "dr.sumayass"
+    },
+    {
+      "name": "Süsən Əliyeva",
+      "slug": "susen-eliyeva",
+      "city": "Bakı",
+      "phone": "+994 70 986 04 08",
+      "instagram": "dr.susanaliyeva"
+    },
+    {
+      "name": "Ülkər Həsənli",
+      "slug": "ulker-hesenli",
+      "city": "Bakı",
+      "phone": "+994 55 641 00 55",
+      "instagram": "dr.ulkarhasanli"
+    },
+    {
+      "name": "Ülviyyə Əhmədova",
+      "slug": "ulviyye-ehmedova",
+      "city": "Bakı",
+      "phone": "+994 99 888 77 41",
+      "instagram": "dr.ulviyye_ehmedova"
+    },
+    {
+      "name": "Vəfa Cəlilova",
+      "slug": "vefa-celilova",
+      "city": "Bakı",
+      "phone": "+994 50 233 23 60",
+      "instagram": "dr.vafacalilova"
+    },
+    {
+      "name": "Vüsalə Cabbarlı",
+      "slug": "vusale-cabbarli",
+      "city": "Bakı",
+      "phone": "+994 50 210 57 80",
+      "instagram": ""
+    },
+    {
+      "name": "Xanım Novruzova",
+      "slug": "xanim-novruzova",
+      "city": "Bakı",
+      "phone": "+994 55 430 32 64",
+      "instagram": "dr.novruzova_x"
+    },
+    {
+      "name": "Xatirə Əliyeva",
+      "slug": "xatire-eliyeva",
+      "city": "Bakı",
+      "phone": "+994 70 608 44 90",
+      "instagram": "dr.xatira_aliyeva"
+    },
+    {
+      "name": "Xədicə Qaraçayeva",
+      "slug": "xedice-qaracayeva",
+      "city": "Bakı",
+      "phone": "+994 55 369 07 39",
+      "instagram": "dr_xadica"
+    },
+    {
+      "name": "Xədicə Səmədli",
+      "slug": "xedice-semedli",
+      "city": "Bakı",
+      "phone": "+994 77 625 04 95",
+      "instagram": "dr.samedli"
+    },
+    {
+      "name": "Yaqut Yaqubova",
+      "slug": "yaqut-yaqubova",
+      "city": "Bakı",
+      "phone": "+994 70 543 33 22",
+      "instagram": "yaqubova_yaqut"
+    },
+    {
+      "name": "Yeganə İbrahimova",
+      "slug": "yegane-ibrahimova",
+      "city": "Bakı",
+      "phone": "+994 51 226 23 33",
+      "instagram": "yeganeh_aesthetics_"
+    },
+    {
+      "name": "Yeganə Kərimova",
+      "slug": "yegane-kerimova",
+      "city": "Bakı",
+      "phone": "+994 50 252 72 27",
+      "instagram": "yegana_karimova_esthetician"
+    },
+    {
+      "name": "Zəhra Əliyeva",
+      "slug": "zehra-eliyeva",
+      "city": "Bakı",
+      "phone": "+994 55 614 31 98",
+      "instagram": "cosmetolog_zahra.gozel"
+    }
+  ]
+}
