@@ -199,3 +199,6 @@ footer{background:#F3EAE8;margin-top:0}
 .fsoc .soc:hover{background:var(--ink);color:#fff}
 
 .cmp.p{aspect-ratio:3/4;width:min(100%,calc(72vh * 3 / 4))}
+
+.tag.vtag{display:inline-flex;align-items:center;gap:4px;font-size:9px;letter-spacing:.6px;padding:2px 7px 2px 4px}
+.tag.vtag svg{flex:none;background:#fff;border-radius:50%}
