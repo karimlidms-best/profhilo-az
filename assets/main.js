@@ -93,31 +93,53 @@
     });
   }
 
-  // Həkimlər kataloqu: axtarış, şəhər, sıralama, "daha çox"
+  // Həkimlər kataloqu: axtarış, şəhər, sıralama, səhifələmə (1 2 3 …)
   var list = document.getElementById('list');
   if (!list) return;
   var cards = Array.prototype.slice.call(list.querySelectorAll('.dcard'));
   var q = document.getElementById('q'), city = document.getElementById('city'), sort = document.getElementById('sort');
-  var cnt = document.getElementById('cnt'), empty = document.getElementById('empty'), more = document.getElementById('moreBtn');
-  var STEP = 24, shown = STEP;
+  var cnt = document.getElementById('cnt'), empty = document.getElementById('empty'), pager = document.getElementById('pager');
+  var PER = 12, page = 1;
 
+  function btn(label, p, opts) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.textContent = label;
+    if (opts && opts.cls) b.className = opts.cls;
+    if (opts && opts.aria) b.setAttribute('aria-label', opts.aria);
+    if (p === page && !(opts && opts.nav)) { b.className += ' on'; b.setAttribute('aria-current', 'page'); }
+    if (opts && opts.disabled) b.disabled = true;
+    else b.addEventListener('click', function () { page = p; apply(); var top = list.getBoundingClientRect().top + window.pageYOffset - 140; window.scrollTo({ top: top, behavior: 'smooth' }); });
+    return b;
+  }
+  function renderPager(pages) {
+    pager.innerHTML = '';
+    if (pages <= 1) { pager.style.display = 'none'; return; }
+    pager.style.display = 'flex';
+    pager.appendChild(btn('‹', page - 1, { nav: true, cls: 'pg-nav', aria: 'Əvvəlki səhifə', disabled: page === 1 }));
+    var nums = [], i;
+    for (i = 1; i <= pages; i++) if (pages <= 7 || i === 1 || i === pages || Math.abs(i - page) <= 1) nums.push(i);
+    nums.forEach(function (n, k) {
+      if (k && n - nums[k - 1] > 1) { var d = document.createElement('span'); d.className = 'pg-dots'; d.textContent = '…'; pager.appendChild(d); }
+      pager.appendChild(btn(String(n), n, { aria: n + '-ci səhifə' }));
+    });
+    pager.appendChild(btn('›', page + 1, { nav: true, cls: 'pg-nav', aria: 'Növbəti səhifə', disabled: page === pages }));
+  }
   function apply() {
     var order = sort.value === 'za' ? cards.slice().reverse() : cards;
     order.forEach(function (c) { list.appendChild(c); });
-    var s = (q.value || '').toLocaleLowerCase('az'), c = city.value, n = 0;
-    order.forEach(function (card) {
-      var ok = (!c || card.dataset.city === c) && (!s || card.dataset.s.indexOf(s) > -1);
-      if (ok) n++;
-      card.classList.toggle('hide', !ok || n > shown);
-    });
-    cnt.textContent = n;
-    empty.style.display = n ? 'none' : 'block';
-    more.style.display = n > shown ? 'inline-flex' : 'none';
-    more.textContent = 'Daha çox göstər (' + Math.max(0, n - shown) + ')';
+    var s = (q.value || '').toLocaleLowerCase('az'), c = city.value;
+    var match = order.filter(function (card) { return (!c || card.dataset.city === c) && (!s || card.dataset.s.indexOf(s) > -1); });
+    var pages = Math.max(1, Math.ceil(match.length / PER));
+    if (page > pages) page = pages;
+    var from = (page - 1) * PER, to = from + PER;
+    order.forEach(function (card) { card.classList.add('hide'); });
+    match.forEach(function (card, i) { if (i >= from && i < to) card.classList.remove('hide'); });
+    cnt.textContent = match.length;
+    empty.style.display = match.length ? 'none' : 'block';
+    renderPager(pages);
   }
-  q.addEventListener('input', function () { shown = STEP; apply(); });
-  city.addEventListener('change', function () { shown = STEP; apply(); });
-  sort.addEventListener('change', function () { shown = STEP; apply(); });
-  more.addEventListener('click', function () { shown += STEP; apply(); });
+  q.addEventListener('input', function () { page = 1; apply(); });
+  city.addEventListener('change', function () { page = 1; apply(); });
+  sort.addEventListener('change', function () { page = 1; apply(); });
   apply();
 })();
