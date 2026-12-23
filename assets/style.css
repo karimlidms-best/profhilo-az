@@ -212,4 +212,3 @@ footer{background:#F3EAE8;margin-top:0}
 .pager .pg-nav{font-size:20px;line-height:1}
 .pager .pg-dots{color:var(--muted);padding:0 2px}
 @media (max-width:480px){.pager{gap:4px}.pager button{min-width:34px;height:38px;padding:0 8px;font-size:14px}}
-img[data-cms-img^="products."]{filter:drop-shadow(0 12px 18px rgba(42,45,69,.14))}
